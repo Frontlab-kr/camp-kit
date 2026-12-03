@@ -8,3 +8,5 @@
 /trunk / 200
 /inside/:id / 200
 /s / 200
+/community / 200
+/community/:id / 200
